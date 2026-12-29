@@ -8,6 +8,10 @@
 [![Release](https://github.com/ith3scp/relaybit/actions/workflows/release.yml/badge.svg)](https://github.com/ith3scp/relaybit/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+<p align="center">
+  <img src="docs/dashboard.png" alt="Relaybit dashboard — live stream relayed to Kick and YouTube" width="360">
+</p>
+
 Relaybit is a high-performance local RTMP ingest server and multi-destination RTMP/RTMPS relay for **Kick** and **YouTube**, built in pure Rust with a native GPU-rendered UI ([`anomalyco/rune`](https://github.com/anomalyco/rune)). Stream once in OBS; Relaybit fans the raw stream out to every destination at once.
 
 ## Download
